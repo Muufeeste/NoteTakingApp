@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ku Kaydi Qoraalkaaga</string>
+
+    <!-- Localizable UI strings -->
+    <string name="note_title">Note Title</string>
+    <string name="note_content">Note Content</string>
+    <string name="save">Save</string>
+    <string name="delete_note">Delete note</string>
+    <string name="delete_confirmation">Are you sure you want to delete this?</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="search">Search</string>
+    <string name="new_note">New Note</string>
+
+    <!-- Toasts / messages -->
+    <string name="note_saved">Note Saved</string>
+    <string name="title_empty">Title cannot be empty</string>
+    <string name="note_deleted">Note Deleted</string>
+
+    <!-- Language menu -->
+    <string name="lang_change">Change language</string>
+
+    <!-- Existing placeholders (you can remove if unused) -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="fab_add_note_desc">Add note</string>
+    <string name="no_notes_available">No Notes Available</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ku Kaydi Qoraalkaaga</string>
+
+    <!-- Somali translations for requested UI strings -->
+    <string name="note_title">Cinwaanka Qoraalka</string>
+    <string name="note_content">Inta ku qor</string>
+    <string name="save">Kaydi</string>
+    <string name="delete_note">Qoraalka Tuur</string>
+    <string name="delete_confirmation">Ma hubtaa innaa tuuraysid?</string>
+    <string name="cancel">May</string>
+    <string name="yes">Haa</string>
+    <string name="search">Raadi</string>
+    <string name="new_note">Qoraal Cusub</string>
+
+    <!-- Optional translations for messages -->
+    <string name="note_saved">Qoraalka waa la kaydiyey</string>
+    <string name="title_empty">Cinwaanka ma madhan karo</string>
+    <string name="note_deleted">Qoraalka waa la tuuray</string>
+
+    <string name="lang_change">Bedel luqadda</string>
+</resources>
